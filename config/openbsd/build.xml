@@ -406,6 +406,7 @@
         <build simple="true" module="shaderc">
 	    <link>
 		<arg value="-L/usr/local/lib"/>
+		<arg value="-lSPIRV-Tools-shared"/>
 		<arg value="-lshaderc_shared"/>
 	    </link>
 	</build>
@@ -415,6 +416,7 @@
 	    <link>
 		<arg value="-L/usr/local/lib"/>
 		<arg value="-lspirv-cross-c-shared"/>
+		<arg value="-lSPIRV-Tools-shared"/>
 	    </link>
 	</build>
 
