@@ -9,7 +9,7 @@ import org.lwjgl.generator.*
 
 val spv_optimizer = "SPVOptimizer".nativeClass(Module.SHADERC, prefix = "SPV", prefixMethod = "spv", binding = simpleBinding(
     Module.SHADERC,
-    libraryExpression = """Configuration.SPIRV_TOOLS_OPTIMIZER_LIBRARY_NAME, Shaderc::getLibrary"""
+    libraryExpression = """Configuration.SPIRV_TOOLS_OPTIMIZER_LIBRARY_NAME, "SPIRV-Tools-shared" """
 )) {
     spv_optimizer_t.p(
         "OptimizerCreate",

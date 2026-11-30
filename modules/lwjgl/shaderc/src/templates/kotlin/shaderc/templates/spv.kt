@@ -9,7 +9,7 @@ import org.lwjgl.generator.*
 
 val spv = "SPV".nativeClass(Module.SHADERC, prefix = "SPV", prefixMethod = "spv", binding = simpleBinding(
     Module.SHADERC,
-    libraryExpression = """Configuration.SPIRV_TOOLS_LIBRARY_NAME, Shaderc::getLibrary"""
+    libraryExpression = """Configuration.SPIRV_TOOLS_LIBRARY_NAME, "SPIRV-Tools-shared" """
 )) {
     EnumConstant(
         "SUCCESS".enum("0"),
